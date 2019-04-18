@@ -6,8 +6,7 @@ Warfare environments, particularly those for Special Operations Forces (SOF), ar
 Crystal LeFebvre, Stephanie Whisman, Victor Dane Smith, Ramsey Elbasheer, Saitarun Irigala, David Salvador, and Pablo Breuer
 ### Keywords
 Military applications, cybersecurity, cyber effects, Internet of Things, Internet of Battle Things, machine learning, artificial intelligence
-### Reference Format
-LeFebvre, C., Whisman, S., Smith, V. D., Elbasheer, R., Irigala, S., Salvador, D., & Breuer, P. (2019) M.A.C.E. : Military applications of cyber effects, GitHub Wiki. 
+
 ### Last Updated 04.18.2019
 
 ## Table of Contents
